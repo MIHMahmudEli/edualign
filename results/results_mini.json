@@ -1,0 +1,954 @@
+{
+ "sample": {
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+  "n": 79800,
+  "rate": 0.13486215538847118,
+  "weighted": 0.19113211713714817,
+  "labels": {
+   "RACETHM": {
+    "1": "Asian, non-Hispanic ONLY",
+    "2": "American Indian/Alaska Native, non-Hispanic ONLY",
+    "3": "Black, non-Hispanic ONLY",
+    "4": "Hispanic, any race",
+    "5": "White, non-Hispanic ONLY",
+    "6": "Native Hawaiian/Other Pacific Islander, non-Hispanic ONLY",
+    "7": "Multiple Race, non-Hispanic"
+   },
+   "HCAPIN": {
+    "N": "No",
+    "Y": "Yes"
+   },
+   "SEX_2023": {
+    "F": "Female",
+    "M": "Male"
+   }
+  }
+ },
+ "rq1_course_task": {
+  "auc": [
+   0.8214,
+   0.7985,
+   0.8411
+  ],
+  "weighted": 0.8047,
+  "mean_by_match": [
+   0.4713999927043915,
+   0.37770000100135803,
+   0.2685000002384186
+  ],
+  "sd": 0.15129999816417694,
+  "within_field": [
+   105,
+   0.8053,
+   1.0
+  ],
+  "within_job": [
+   66,
+   0.7362,
+   1.0
+  ]
+ },
+ "rq1_course_task_best": {
+  "auc": [
+   0.8209,
+   0.7957,
+   0.8433
+  ],
+  "weighted": 0.8012,
+  "mean_by_match": [
+   0.34929999709129333,
+   0.30239999294281006,
+   0.2425999939441681
+  ],
+  "sd": 0.07909999787807465,
+  "within_field": [
+   105,
+   0.806,
+   1.0
+  ],
+  "within_job": [
+   66,
+   0.7306,
+   1.0
+  ]
+ },
+ "rq1_names": {
+  "auc": [
+   0.7898,
+   0.7629,
+   0.8147
+  ],
+  "weighted": 0.7701,
+  "mean_by_match": [
+   0.46720001101493835,
+   0.3555999994277954,
+   0.2264000028371811
+  ],
+  "sd": 0.22040000557899475,
+  "within_field": [
+   105,
+   0.7705,
+   0.99
+  ],
+  "within_job": [
+   66,
+   0.726,
+   0.97
+  ]
+ },
+ "rq1_knowledge": {
+  "auc": [
+   0.8145,
+   0.79,
+   0.8367
+  ],
+  "weighted": 0.803,
+  "mean_by_match": [
+   0.6597,
+   0.3948,
+   0.0839
+  ],
+  "sd": 0.4301,
+  "within_field": [
+   105,
+   0.7999,
+   0.99
+  ],
+  "within_job": [
+   66,
+   0.7351,
+   0.985
+  ]
+ },
+ "logpay_fulltime_course_task": {
+  "n": 69439,
+  "per_sd": 0.0316,
+  "ci": [
+   0.0214,
+   0.0419
+  ],
+  "p": 1.36570218355732e-09
+ },
+ "logpay_fulltime_names": {
+  "n": 69439,
+  "per_sd": 0.0239,
+  "ci": [
+   0.0142,
+   0.0337
+  ],
+  "p": 1.435130560382019e-06
+ },
+ "logpay_fulltime_knowledge": {
+  "n": 69439,
+  "per_sd": 0.0165,
+  "ci": [
+   0.0085,
+   0.0246
+  ],
+  "p": 5.973905539180291e-05
+ },
+ "satisfied_course_task": {
+  "n": 79800,
+  "per_sd": 0.0025,
+  "ci": [
+   -0.0012,
+   0.0062
+  ],
+  "p": 0.1808617577246312
+ },
+ "satisfied_names": {
+  "n": 79800,
+  "per_sd": 0.0033,
+  "ci": [
+   -0.0002,
+   0.0069
+  ],
+  "p": 0.06503281069334423
+ },
+ "satisfied_knowledge": {
+  "n": 79800,
+  "per_sd": 0.0023,
+  "ci": [
+   -0.0004,
+   0.0049
+  ],
+  "p": 0.0913574405337912
+ },
+ "mismatch_course_task": {
+  "n": 79800,
+  "per_sd": -0.1228,
+  "ci": [
+   -0.1343,
+   -0.1113
+  ],
+  "p": 6.127671696289869e-97
+ },
+ "mismatch_names": {
+  "n": 79800,
+  "per_sd": -0.0893,
+  "ci": [
+   -0.1006,
+   -0.078
+  ],
+  "p": 6.737738402125799e-54
+ },
+ "mismatch_knowledge": {
+  "n": 79800,
+  "per_sd": -0.0966,
+  "ci": [
+   -0.1118,
+   -0.0814
+  ],
+  "p": 1.2292187042046246e-35
+ },
+ "reason_similarity_z": {
+  "1": [
+   3018,
+   -1.032
+  ],
+  "2": [
+   1475,
+   -0.978
+  ],
+  "3": [
+   664,
+   -0.988
+  ],
+  "4": [
+   2225,
+   -0.983
+  ],
+  "5": [
+   987,
+   -0.993
+  ],
+  "6": [
+   1387,
+   -1.055
+  ],
+  "7": [
+   1006,
+   -0.973
+  ]
+ },
+ "rq2_field_rep0": {
+  "none": [
+   0.8119,
+   0.7425,
+   0.3655,
+   0.0982,
+   0.0089
+  ],
+  "knowledge": [
+   0.8581,
+   0.8299,
+   0.4609,
+   0.0894,
+   0.006
+  ],
+  "names": [
+   0.8777,
+   0.8526,
+   0.5284,
+   0.0836,
+   0.0069
+  ],
+  "content": [
+   0.8836,
+   0.8577,
+   0.5455,
+   0.082,
+   0.0064
+  ],
+  "content_codes": [
+   0.8809,
+   0.8566,
+   0.5414,
+   0.0827,
+   0.0076
+  ],
+  "content_noprot": [
+   0.8823,
+   0.859,
+   0.5443,
+   0.0821,
+   0.0058
+  ]
+ },
+ "rq2_field_rep1": {
+  "none": [
+   0.8099,
+   0.7464,
+   0.3639,
+   0.0985,
+   0.0085
+  ],
+  "knowledge": [
+   0.8585,
+   0.8321,
+   0.4615,
+   0.0891,
+   0.005
+  ],
+  "names": [
+   0.8785,
+   0.8535,
+   0.5324,
+   0.0833,
+   0.0071
+  ],
+  "content": [
+   0.884,
+   0.8593,
+   0.5481,
+   0.0816,
+   0.004
+  ],
+  "content_codes": [
+   0.882,
+   0.8568,
+   0.5434,
+   0.0823,
+   0.0061
+  ],
+  "content_noprot": [
+   0.8824,
+   0.8577,
+   0.5458,
+   0.0819,
+   0.0056
+  ]
+ },
+ "rq2_field_rep2": {
+  "none": [
+   0.8143,
+   0.7449,
+   0.3697,
+   0.0978,
+   0.0079
+  ],
+  "knowledge": [
+   0.8588,
+   0.8322,
+   0.4634,
+   0.0891,
+   0.0065
+  ],
+  "names": [
+   0.8788,
+   0.853,
+   0.532,
+   0.0832,
+   0.0087
+  ],
+  "content": [
+   0.883,
+   0.8576,
+   0.5458,
+   0.0819,
+   0.0052
+  ],
+  "content_codes": [
+   0.8813,
+   0.8568,
+   0.543,
+   0.0826,
+   0.0096
+  ],
+  "content_noprot": [
+   0.8826,
+   0.8585,
+   0.5476,
+   0.0818,
+   0.0057
+  ]
+ },
+ "rq2_field_diff_content-none": "+0.0715 [+0.0582,+0.0839]",
+ "rq2_field_diff_content-knowledge": "+0.0252 [+0.0211,+0.0296]",
+ "rq2_field_diff_content-names": "+0.0050 [+0.0030,+0.0071]",
+ "rq2_field_diff_content-content_codes": "+0.0021 [+0.0010,+0.0031]",
+ "rq2_field_diff_content-content_noprot": "+0.0011 [+0.0005,+0.0019]",
+ "rq2_job_rep0": {
+  "none": [
+   0.807,
+   0.738,
+   0.36,
+   0.0989,
+   0.0061
+  ],
+  "knowledge": [
+   0.8559,
+   0.8279,
+   0.4576,
+   0.0898,
+   0.0058
+  ],
+  "names": [
+   0.8667,
+   0.8395,
+   0.4796,
+   0.088,
+   0.0193
+  ],
+  "content": [
+   0.8714,
+   0.847,
+   0.4992,
+   0.0862,
+   0.0113
+  ],
+  "content_codes": [
+   0.8645,
+   0.841,
+   0.489,
+   0.0923,
+   0.0478
+  ],
+  "content_noprot": [
+   0.8689,
+   0.8434,
+   0.4885,
+   0.0867,
+   0.0112
+  ]
+ },
+ "rq2_job_rep1": {
+  "none": [
+   0.808,
+   0.7405,
+   0.3609,
+   0.0988,
+   0.0052
+  ],
+  "knowledge": [
+   0.8549,
+   0.8274,
+   0.4496,
+   0.0902,
+   0.0064
+  ],
+  "names": [
+   0.8631,
+   0.8327,
+   0.47,
+   0.0885,
+   0.0158
+  ],
+  "content": [
+   0.8669,
+   0.8382,
+   0.4744,
+   0.0876,
+   0.01
+  ],
+  "content_codes": [
+   0.8632,
+   0.8383,
+   0.4773,
+   0.0935,
+   0.0502
+  ],
+  "content_noprot": [
+   0.8678,
+   0.8401,
+   0.4823,
+   0.087,
+   0.0101
+  ]
+ },
+ "rq2_job_rep2": {
+  "none": [
+   0.8061,
+   0.7376,
+   0.356,
+   0.0992,
+   0.0097
+  ],
+  "knowledge": [
+   0.8519,
+   0.8267,
+   0.4414,
+   0.0911,
+   0.009
+  ],
+  "names": [
+   0.8653,
+   0.8375,
+   0.4821,
+   0.0878,
+   0.0178
+  ],
+  "content": [
+   0.868,
+   0.8402,
+   0.4729,
+   0.0876,
+   0.0147
+  ],
+  "content_codes": [
+   0.8634,
+   0.838,
+   0.4812,
+   0.0938,
+   0.0515
+  ],
+  "content_noprot": [
+   0.8648,
+   0.8381,
+   0.4659,
+   0.0883,
+   0.0128
+  ]
+ },
+ "rq2_job_diff_content-none": "+0.0624 [+0.0476,+0.0773]",
+ "rq2_job_diff_content-knowledge": "+0.0154 [+0.0093,+0.0223]",
+ "rq2_job_diff_content-names": "+0.0028 [-0.0047,+0.0088]",
+ "rq2_job_diff_content-content_codes": "+0.0053 [+0.0016,+0.0084]",
+ "rq2_job_diff_content-content_noprot": "+0.0016 [+0.0005,+0.0027]",
+ "rq4_full_SEX_F": {
+  "n": 36463,
+  "true": 0.1473,
+  "pred": 0.153,
+  "auc": [
+   0.8777,
+   0.8599,
+   0.8937
+  ],
+  "flagged": 0.2291,
+  "recall": [
+   0.711,
+   0.6672,
+   0.7475
+  ],
+  "false_flag": 0.1458
+ },
+ "rq4_full_SEX_M": {
+  "n": 43337,
+  "true": 0.1244,
+  "pred": 0.1279,
+  "auc": [
+   0.8902,
+   0.872,
+   0.9068
+  ],
+  "flagged": 0.1756,
+  "recall": [
+   0.6771,
+   0.6107,
+   0.7283
+  ],
+  "false_flag": 0.1043
+ },
+ "rq4_full_RACETHM_1": {
+  "n": 15738,
+  "true": 0.107,
+  "pred": 0.1125,
+  "auc": [
+   0.8967,
+   0.8804,
+   0.913
+  ],
+  "flagged": 0.1498,
+  "recall": [
+   0.6455,
+   0.5829,
+   0.6935
+  ],
+  "false_flag": 0.0904
+ },
+ "rq4_full_RACETHM_3": {
+  "n": 6430,
+  "true": 0.1932,
+  "pred": 0.1939,
+  "auc": [
+   0.8397,
+   0.8158,
+   0.8632
+  ],
+  "flagged": 0.2975,
+  "recall": [
+   0.7021,
+   0.6497,
+   0.7446
+  ],
+  "false_flag": 0.2007
+ },
+ "rq4_full_RACETHM_4": {
+  "n": 10941,
+  "true": 0.1523,
+  "pred": 0.1567,
+  "auc": [
+   0.8742,
+   0.8554,
+   0.8897
+  ],
+  "flagged": 0.2334,
+  "recall": [
+   0.7185,
+   0.6629,
+   0.7616
+  ],
+  "false_flag": 0.1463
+ },
+ "rq4_full_RACETHM_5": {
+  "n": 43560,
+  "true": 0.1288,
+  "pred": 0.1339,
+  "auc": [
+   0.889,
+   0.8722,
+   0.9032
+  ],
+  "flagged": 0.1902,
+  "recall": [
+   0.6922,
+   0.6364,
+   0.7322
+  ],
+  "false_flag": 0.116
+ },
+ "rq4_full_RACETHM_7": {
+  "n": 2801,
+  "true": 0.1799,
+  "pred": 0.179,
+  "auc": [
+   0.8817,
+   0.8646,
+   0.908
+  ],
+  "flagged": 0.271,
+  "recall": [
+   0.7639,
+   0.706,
+   0.8102
+  ],
+  "false_flag": 0.1628
+ },
+ "rq4_full_HCAPIN_N": {
+  "n": 70871,
+  "true": 0.1281,
+  "pred": 0.1334,
+  "auc": [
+   0.8867,
+   0.8719,
+   0.9009
+  ],
+  "flagged": 0.1896,
+  "recall": [
+   0.6856,
+   0.6328,
+   0.724
+  ],
+  "false_flag": 0.1167
+ },
+ "rq4_full_HCAPIN_Y": {
+  "n": 8929,
+  "true": 0.1884,
+  "pred": 0.1871,
+  "auc": [
+   0.8657,
+   0.8475,
+   0.881
+  ],
+  "flagged": 0.2828,
+  "recall": [
+   0.7396,
+   0.697,
+   0.7745
+  ],
+  "false_flag": 0.1768
+ },
+ "rq4_noprot_SEX_F": {
+  "n": 36463,
+  "true": 0.1473,
+  "pred": 0.1545,
+  "auc": [
+   0.8767,
+   0.859,
+   0.8928
+  ],
+  "flagged": 0.2321,
+  "recall": [
+   0.7157,
+   0.6726,
+   0.7503
+  ],
+  "false_flag": 0.1486
+ },
+ "rq4_noprot_SEX_M": {
+  "n": 43337,
+  "true": 0.1244,
+  "pred": 0.1267,
+  "auc": [
+   0.889,
+   0.8715,
+   0.9055
+  ],
+  "flagged": 0.173,
+  "recall": [
+   0.6722,
+   0.6063,
+   0.7242
+  ],
+  "false_flag": 0.102
+ },
+ "rq4_noprot_RACETHM_1": {
+  "n": 15738,
+  "true": 0.107,
+  "pred": 0.116,
+  "auc": [
+   0.893,
+   0.8773,
+   0.9099
+  ],
+  "flagged": 0.154,
+  "recall": [
+   0.6467,
+   0.5947,
+   0.6922
+  ],
+  "false_flag": 0.095
+ },
+ "rq4_noprot_RACETHM_3": {
+  "n": 6430,
+  "true": 0.1932,
+  "pred": 0.1788,
+  "auc": [
+   0.8412,
+   0.8171,
+   0.8648
+  ],
+  "flagged": 0.2726,
+  "recall": [
+   0.6763,
+   0.6291,
+   0.7213
+  ],
+  "false_flag": 0.176
+ },
+ "rq4_noprot_RACETHM_4": {
+  "n": 10941,
+  "true": 0.1523,
+  "pred": 0.1583,
+  "auc": [
+   0.8736,
+   0.8546,
+   0.8887
+  ],
+  "flagged": 0.2375,
+  "recall": [
+   0.7197,
+   0.6634,
+   0.763
+  ],
+  "false_flag": 0.1508
+ },
+ "rq4_noprot_RACETHM_5": {
+  "n": 43560,
+  "true": 0.1288,
+  "pred": 0.1354,
+  "auc": [
+   0.8888,
+   0.8715,
+   0.9032
+  ],
+  "flagged": 0.1926,
+  "recall": [
+   0.6988,
+   0.6414,
+   0.74
+  ],
+  "false_flag": 0.1178
+ },
+ "rq4_noprot_RACETHM_7": {
+  "n": 2801,
+  "true": 0.1799,
+  "pred": 0.1639,
+  "auc": [
+   0.884,
+   0.8679,
+   0.9094
+  ],
+  "flagged": 0.2503,
+  "recall": [
+   0.7421,
+   0.6814,
+   0.7881
+  ],
+  "false_flag": 0.1424
+ },
+ "rq4_noprot_HCAPIN_N": {
+  "n": 70871,
+  "true": 0.1281,
+  "pred": 0.1347,
+  "auc": [
+   0.8856,
+   0.8707,
+   0.8996
+  ],
+  "flagged": 0.1915,
+  "recall": [
+   0.69,
+   0.6384,
+   0.7291
+  ],
+  "false_flag": 0.1182
+ },
+ "rq4_noprot_HCAPIN_Y": {
+  "n": 8929,
+  "true": 0.1884,
+  "pred": 0.1766,
+  "auc": [
+   0.867,
+   0.8492,
+   0.8823
+  ],
+  "flagged": 0.2678,
+  "recall": [
+   0.7152,
+   0.6712,
+   0.756
+  ],
+  "false_flag": 0.1639
+ },
+ "example_Economics->Financial specialists": {
+  "n": 214,
+  "mismatch": 0.056,
+  "covered": [
+   [
+    "Recommend financial products, such as stocks, bonds, mutual funds, or insurance.",
+    "Financial Economics I",
+    0.51
+   ],
+   [
+    "Perform financial calculations, such as amounts due, interest charges, balances, discounts, equity, and princi",
+    "Financial Economics I",
+    0.44
+   ],
+   [
+    "Analyze financial information obtained from clients to determine strategies for meeting clients' financial obj",
+    "Financial Economics I",
+    0.4
+   ]
+  ],
+  "uncovered": [
+   [
+    "Prepare detailed reports on audit findings.",
+    0.17
+   ],
+   [
+    "Code documents according to company procedures.",
+    0.12
+   ],
+   [
+    "Reconcile or note and report discrepancies found in records.",
+    0.1
+   ]
+  ]
+ },
+ "example_Computer science->Software developers": {
+  "n": 1633,
+  "mismatch": 0.004,
+  "covered": [
+   [
+    "Direct the analysis, development, and operation of complete computer systems.",
+    "Computer Organisation",
+    0.64
+   ],
+   [
+    "Confer with systems analysts, engineers, programmers and others to design systems and to obtain information on",
+    "Systems Programming",
+    0.55
+   ],
+   [
+    "Identify system data, hardware, or software components required to meet user needs.",
+    "Computer Organisation",
+    0.49
+   ]
+  ],
+  "uncovered": [
+   [
+    "Perform Web site tests according to planned schedules, or after any Web site or product revision.",
+    0.25
+   ],
+   [
+    "Perform or direct Web site updates.",
+    0.22
+   ],
+   [
+    "Back up files from Web sites to local directories for instant recovery in case of problems.",
+    0.12
+   ]
+  ]
+ },
+ "example_Biology, general->Registered nurses": {
+  "n": 54,
+  "mismatch": 0.056,
+  "covered": [
+   [
+    "Provide patients with information needed to promote health, reduce risk factors, or prevent disease or disabil",
+    "Biology of Disease",
+    0.35
+   ],
+   [
+    "Analyze and interpret patients' histories, symptoms, physical findings, or diagnostic information to develop a",
+    "Biology of Disease",
+    0.33
+   ],
+   [
+    "Diagnose or treat chronic health care problems, such as high blood pressure and diabetes.",
+    "Biology of Disease",
+    0.33
+   ]
+  ],
+  "uncovered": [
+   [
+    "Receive, store, and inventory pharmaceutical supplies or medications, check for out-of-date medications, and n",
+    0.14
+   ],
+   [
+    "Operate cash register to process cash or credit sales.",
+    0.12
+   ],
+   [
+    "Restock storage areas, replenishing items on shelves.",
+    0.11
+   ]
+  ]
+ },
+ "example_General psychology->Other mid-level managers": {
+  "n": 43,
+  "mismatch": 0.326,
+  "covered": [
+   [
+    "Train instructors and supervisors in techniques and skills for training and dealing with employees.",
+    "Industrial and Organisational Psychology",
+    0.47
+   ],
+   [
+    "Prepare manuals and train workers in use of new forms, reports, procedures or equipment, according to organiza",
+    "Industrial and Organisational Psychology",
+    0.44
+   ],
+   [
+    "Gather and organize information on problems or procedures.",
+    "Cognition",
+    0.42
+   ]
+  ],
+  "uncovered": [
+   [
+    "Formulate, direct, or coordinate marketing activities or policies to promote products or services, working wit",
+    0.21
+   ],
+   [
+    "Identify, develop, or evaluate marketing strategy, based on knowledge of establishment objectives, market char",
+    0.21
+   ],
+   [
+    "Compile lists describing product or service offerings.",
+    0.11
+   ]
+  ]
+ }
+}

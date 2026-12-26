@@ -1,0 +1,58 @@
+{
+ "llm_Qwen2_names": {
+  "seconds": 634,
+  "covered": 1.0,
+  "digit_mass": 1.0,
+  "auc": [
+   0.8115,
+   0.7666,
+   0.8449
+  ],
+  "weighted": 0.7794,
+  "within_field": 0.7987,
+  "within_job": 0.7339,
+  "corr_course_task": 0.595
+ },
+ "llm_Qwen2_content": {
+  "seconds": 1705,
+  "covered": 1.0,
+  "digit_mass": 1.0,
+  "auc": [
+   0.8136,
+   0.7918,
+   0.8324
+  ],
+  "weighted": 0.7964,
+  "within_field": 0.8003,
+  "within_job": 0.7308,
+  "corr_course_task": 0.649
+ },
+ "llm_OLMo-_names": {
+  "seconds": 568,
+  "covered": 1.0,
+  "digit_mass": 0.998,
+  "auc": [
+   0.7964,
+   0.7732,
+   0.817
+  ],
+  "weighted": 0.7771,
+  "within_field": 0.7794,
+  "within_job": 0.7005,
+  "corr_course_task": 0.483
+ },
+ "llm_OLMo-_content": {
+  "seconds": 1688,
+  "covered": 1.0,
+  "digit_mass": 1.0,
+  "auc": [
+   0.7942,
+   0.7688,
+   0.8177
+  ],
+  "weighted": 0.7726,
+  "within_field": 0.7734,
+  "within_job": 0.6861,
+  "corr_course_task": 0.49
+ }
+}

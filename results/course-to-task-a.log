@@ -1,0 +1,100 @@
+[{"stream_name":"stdout","time":14.762951867,"data":"[14s] device cuda 2.11.0+cu130\n"}
+,{"stream_name":"stderr","time":52.155413936,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":53.864891959,"data":"\rLoading weights:   0%|          | 0/103 [00:00\u003c?, ?it/s]\rLoading weights: 100%|██████████| 103/103 [00:00\u003c00:00, 2321.98it/s]\n"}
+,{"stream_name":"stdout","time":56.396651203,"data":"catalogue 6875 distinct 5716\n"}
+,{"stream_name":"stdout","time":72.894894321,"data":"[72s] courses 5716 tasks 18797\n"}
+,{"stream_name":"stdout","time":73.799839085,"data":"[73s] n 79800 families 7 knowledge baseline alone AUC 0.8145\n"}
+,{"stream_name":"stdout","time":74.718066433,"data":"[74s] smoke concat 0.4 s\n"}
+,{"stream_name":"stdout","time":74.778466358,"data":"[74s] smoke concat 0.1 s\n"}
+,{"stream_name":"stdout","time":75.112598597,"data":"[74s] smoke c2t 0.3 s\n"}
+,{"stream_name":"stdout","time":75.220114067,"data":"[74s] smoke c2t 0.1 s\n"}
+,{"stream_name":"stdout","time":75.310643686,"data":"[74s] smoke nocross 0.1 s\n"}
+,{"stream_name":"stdout","time":75.413856502,"data":"[75s] smoke wrongtask 0.1 s\n"}
+,{"stream_name":"stdout","time":510.649048522,"data":"[510s] job rep 0 LGBM_broad         AUC 0.8052 weighted 0.7347 AP 0.3578 Brier 0.0991 ECE 0.0072 \n"}
+,{"stream_name":"stdout","time":510.704674402,"data":"[510s] job rep 0 LGBM_knowledge     AUC 0.8549 weighted 0.8273 AP 0.4507 Brier 0.0901 ECE 0.0067 \n"}
+,{"stream_name":"stdout","time":510.757068152,"data":"[510s] job rep 0 LGBM_evidence      AUC 0.8631 weighted 0.8370 AP 0.4773 Brier 0.0940 ECE 0.0515 \n"}
+,{"stream_name":"stdout","time":510.854701097,"data":"[510s] job rep 0 concat             AUC 0.8688 weighted 0.8428 AP 0.5021 Brier 0.0860 ECE 0.0070 seeds 0.8647 0.8654 0.8658 epoch 4.4\n"}
+,{"stream_name":"stdout","time":510.955088481,"data":"[510s] job rep 0 concat_drop        AUC 0.8682 weighted 0.8423 AP 0.5007 Brier 0.0861 ECE 0.0075 seeds 0.8638 0.8673 0.8641 epoch 4.5\n"}
+,{"stream_name":"stdout","time":511.052133377,"data":"[510s] job rep 0 c2t                AUC 0.8694 weighted 0.8448 AP 0.5020 Brier 0.0859 ECE 0.0089 seeds 0.8659 0.8681 0.8638 epoch 4.0\n"}
+,{"stream_name":"stdout","time":511.153229908,"data":"[510s] job rep 0 c2t_drop           AUC 0.8700 weighted 0.8452 AP 0.5051 Brier 0.0856 ECE 0.0089 seeds 0.8687 0.8672 0.8655 epoch 4.3\n"}
+,{"stream_name":"stdout","time":511.270662447,"data":"[510s] job rep 0 nocross_drop       AUC 0.8695 weighted 0.8437 AP 0.5028 Brier 0.0858 ECE 0.0057 seeds 0.8692 0.8671 0.8647 epoch 4.5\n"}
+,{"stream_name":"stdout","time":511.374334862,"data":"[511s] job rep 0 wrongtask_drop     AUC 0.8594 weighted 0.8319 AP 0.4852 Brier 0.0880 ECE 0.0135 seeds 0.8591 0.8548 0.8527 epoch 4.6\n"}
+,{"stream_name":"stdout","time":511.428839619,"data":"[511s] job rep 0 c2t_drop+LGBM      AUC 0.8726 weighted 0.8473 AP 0.5049 Brier 0.0872 ECE 0.0272 \n"}
+,{"stream_name":"stdout","time":511.482008406,"data":"[511s] job rep 0 concat_drop+LGBM   AUC 0.8722 weighted 0.8463 AP 0.5032 Brier 0.0876 ECE 0.0281 \n"}
+,{"stream_name":"stdout","time":517.636984406,"data":"[517s] job rep 0 DIFF c2t_drop - concat_drop +0.0018 [-0.0003,+0.0045]\n"}
+,{"stream_name":"stdout","time":523.897656056,"data":"[523s] job rep 0 DIFF c2t - concat +0.0007 [-0.0023,+0.0039]\n"}
+,{"stream_name":"stdout","time":530.076995547,"data":"[529s] job rep 0 DIFF concat_drop - concat -0.0005 [-0.0017,+0.0005]\n"}
+,{"stream_name":"stdout","time":536.296854756,"data":"[535s] job rep 0 DIFF c2t_drop - nocross_drop +0.0005 [-0.0009,+0.0019]\n"}
+,{"stream_name":"stdout","time":542.578224765,"data":"[542s] job rep 0 DIFF c2t_drop - wrongtask_drop +0.0106 [+0.0048,+0.0191]\n"}
+,{"stream_name":"stdout","time":548.861419233,"data":"[548s] job rep 0 DIFF c2t_drop - LGBM_broad +0.0648 [+0.0503,+0.0793]\n"}
+,{"stream_name":"stdout","time":555.210401064,"data":"[554s] job rep 0 DIFF c2t_drop - LGBM_evidence +0.0069 [+0.0017,+0.0126]\n"}
+,{"stream_name":"stdout","time":561.53364658,"data":"[561s] job rep 0 DIFF c2t_drop - LGBM_knowledge +0.0151 [+0.0082,+0.0234]\n"}
+,{"stream_name":"stdout","time":567.882285654,"data":"[567s] job rep 0 DIFF c2t_drop+LGBM - concat_drop+LGBM +0.0004 [-0.0006,+0.0016]\n"}
+,{"stream_name":"stdout","time":1061.959551466,"data":"[1061s] job rep 1 LGBM_broad         AUC 0.8077 weighted 0.7354 AP 0.3626 Brier 0.0988 ECE 0.0060 \n"}
+,{"stream_name":"stdout","time":1062.014254644,"data":"[1061s] job rep 1 LGBM_knowledge     AUC 0.8558 weighted 0.8272 AP 0.4529 Brier 0.0900 ECE 0.0072 \n"}
+,{"stream_name":"stdout","time":1062.068644871,"data":"[1061s] job rep 1 LGBM_evidence      AUC 0.8657 weighted 0.8392 AP 0.4843 Brier 0.0929 ECE 0.0495 \n"}
+,{"stream_name":"stdout","time":1062.167086816,"data":"[1061s] job rep 1 concat             AUC 0.8675 weighted 0.8404 AP 0.4890 Brier 0.0868 ECE 0.0101 seeds 0.8632 0.8665 0.8651 epoch 5.9\n"}
+,{"stream_name":"stdout","time":1062.267732309,"data":"[1061s] job rep 1 concat_drop        AUC 0.8650 weighted 0.8384 AP 0.4835 Brier 0.0875 ECE 0.0112 seeds 0.8633 0.8642 0.8613 epoch 6.3\n"}
+,{"stream_name":"stdout","time":1062.372292913,"data":"[1062s] job rep 1 c2t                AUC 0.8671 weighted 0.8399 AP 0.4894 Brier 0.0868 ECE 0.0096 seeds 0.8624 0.8655 0.8664 epoch 4.6\n"}
+,{"stream_name":"stdout","time":1062.476386755,"data":"[1062s] job rep 1 c2t_drop           AUC 0.8652 weighted 0.8383 AP 0.4878 Brier 0.0871 ECE 0.0077 seeds 0.8635 0.8642 0.8623 epoch 6.0\n"}
+,{"stream_name":"stdout","time":1062.577932701,"data":"[1062s] job rep 1 nocross_drop       AUC 0.8671 weighted 0.8394 AP 0.4889 Brier 0.0868 ECE 0.0054 seeds 0.8649 0.8639 0.8664 epoch 5.9\n"}
+,{"stream_name":"stdout","time":1062.675864676,"data":"[1062s] job rep 1 wrongtask_drop     AUC 0.8567 weighted 0.8275 AP 0.4716 Brier 0.0891 ECE 0.0151 seeds 0.8554 0.8515 0.8554 epoch 5.7\n"}
+,{"stream_name":"stdout","time":1062.728861948,"data":"[1062s] job rep 1 c2t_drop+LGBM      AUC 0.8710 weighted 0.8454 AP 0.5006 Brier 0.0872 ECE 0.0224 \n"}
+,{"stream_name":"stdout","time":1062.782483777,"data":"[1062s] job rep 1 concat_drop+LGBM   AUC 0.8713 weighted 0.8458 AP 0.4983 Brier 0.0871 ECE 0.0218 \n"}
+,{"stream_name":"stdout","time":1068.955877312,"data":"[1068s] job rep 1 DIFF c2t_drop - concat_drop +0.0002 [-0.0025,+0.0028]\n"}
+,{"stream_name":"stdout","time":1075.211791805,"data":"[1074s] job rep 1 DIFF c2t - concat -0.0005 [-0.0029,+0.0016]\n"}
+,{"stream_name":"stdout","time":1081.470953896,"data":"[1081s] job rep 1 DIFF concat_drop - concat -0.0025 [-0.0061,+0.0001]\n"}
+,{"stream_name":"stdout","time":1087.644139224,"data":"[1087s] job rep 1 DIFF c2t_drop - nocross_drop -0.0019 [-0.0045,+0.0006]\n"}
+,{"stream_name":"stdout","time":1093.919213847,"data":"[1093s] job rep 1 DIFF c2t_drop - wrongtask_drop +0.0085 [+0.0026,+0.0154]\n"}
+,{"stream_name":"stdout","time":1100.122164929,"data":"[1099s] job rep 1 DIFF c2t_drop - LGBM_broad +0.0576 [+0.0355,+0.0774]\n"}
+,{"stream_name":"stdout","time":1106.410267414,"data":"[1106s] job rep 1 DIFF c2t_drop - LGBM_evidence -0.0005 [-0.0117,+0.0094]\n"}
+,{"stream_name":"stdout","time":1112.742326821,"data":"[1112s] job rep 1 DIFF c2t_drop - LGBM_knowledge +0.0094 [-0.0081,+0.0221]\n"}
+,{"stream_name":"stdout","time":1119.086632183,"data":"[1118s] job rep 1 DIFF c2t_drop+LGBM - concat_drop+LGBM -0.0003 [-0.0017,+0.0012]\n"}
+,{"stream_name":"stdout","time":1624.448010901,"data":"[1624s] field rep 0 LGBM_broad         AUC 0.8126 weighted 0.7452 AP 0.3704 Brier 0.0980 ECE 0.0069 \n"}
+,{"stream_name":"stdout","time":1624.503824591,"data":"[1624s] field rep 0 LGBM_knowledge     AUC 0.8586 weighted 0.8310 AP 0.4619 Brier 0.0892 ECE 0.0058 \n"}
+,{"stream_name":"stdout","time":1624.55764664,"data":"[1624s] field rep 0 LGBM_evidence      AUC 0.8818 weighted 0.8583 AP 0.5409 Brier 0.0824 ECE 0.0051 \n"}
+,{"stream_name":"stdout","time":1624.658062388,"data":"[1624s] field rep 0 concat             AUC 0.8798 weighted 0.8563 AP 0.5372 Brier 0.0826 ECE 0.0059 seeds 0.8781 0.8775 0.8770 epoch 5.5\n"}
+,{"stream_name":"stdout","time":1624.759915459,"data":"[1624s] field rep 0 concat_drop        AUC 0.8800 weighted 0.8567 AP 0.5404 Brier 0.0825 ECE 0.0053 seeds 0.8779 0.8792 0.8762 epoch 5.9\n"}
+,{"stream_name":"stdout","time":1624.860766553,"data":"[1624s] field rep 0 c2t                AUC 0.8811 weighted 0.8571 AP 0.5445 Brier 0.0821 ECE 0.0048 seeds 0.8788 0.8791 0.8791 epoch 5.4\n"}
+,{"stream_name":"stdout","time":1624.963920203,"data":"[1624s] field rep 0 c2t_drop           AUC 0.8823 weighted 0.8580 AP 0.5461 Brier 0.0819 ECE 0.0048 seeds 0.8807 0.8801 0.8806 epoch 7.0\n"}
+,{"stream_name":"stdout","time":1625.067267124,"data":"[1624s] field rep 0 nocross_drop       AUC 0.8819 weighted 0.8586 AP 0.5447 Brier 0.0821 ECE 0.0049 seeds 0.8788 0.8799 0.8809 epoch 6.2\n"}
+,{"stream_name":"stdout","time":1625.168008741,"data":"[1624s] field rep 0 wrongtask_drop     AUC 0.8783 weighted 0.8547 AP 0.5340 Brier 0.0828 ECE 0.0030 seeds 0.8751 0.8769 0.8767 epoch 5.6\n"}
+,{"stream_name":"stdout","time":1625.222166313,"data":"[1624s] field rep 0 c2t_drop+LGBM      AUC 0.8853 weighted 0.8615 AP 0.5506 Brier 0.0813 ECE 0.0054 \n"}
+,{"stream_name":"stdout","time":1625.277962515,"data":"[1624s] field rep 0 concat_drop+LGBM   AUC 0.8840 weighted 0.8607 AP 0.5478 Brier 0.0816 ECE 0.0057 \n"}
+,{"stream_name":"stdout","time":1631.871786605,"data":"[1631s] field rep 0 DIFF c2t_drop - concat_drop +0.0023 [+0.0013,+0.0037]\n"}
+,{"stream_name":"stdout","time":1638.196439571,"data":"[1637s] field rep 0 DIFF c2t - concat +0.0013 [+0.0005,+0.0021]\n"}
+,{"stream_name":"stdout","time":1644.754674866,"data":"[1644s] field rep 0 DIFF concat_drop - concat +0.0002 [-0.0006,+0.0009]\n"}
+,{"stream_name":"stdout","time":1651.199673704,"data":"[1650s] field rep 0 DIFF c2t_drop - nocross_drop +0.0004 [-0.0001,+0.0011]\n"}
+,{"stream_name":"stdout","time":1657.601018875,"data":"[1657s] field rep 0 DIFF c2t_drop - wrongtask_drop +0.0041 [+0.0025,+0.0055]\n"}
+,{"stream_name":"stdout","time":1663.885202907,"data":"[1663s] field rep 0 DIFF c2t_drop - LGBM_broad +0.0697 [+0.0569,+0.0815]\n"}
+,{"stream_name":"stdout","time":1670.103686484,"data":"[1669s] field rep 0 DIFF c2t_drop - LGBM_evidence +0.0005 [-0.0022,+0.0029]\n"}
+,{"stream_name":"stdout","time":1676.382099884,"data":"[1676s] field rep 0 DIFF c2t_drop - LGBM_knowledge +0.0238 [+0.0192,+0.0298]\n"}
+,{"stream_name":"stdout","time":1682.742139662,"data":"[1682s] field rep 0 DIFF c2t_drop+LGBM - concat_drop+LGBM +0.0013 [+0.0008,+0.0020]\n"}
+,{"stream_name":"stdout","time":2152.330267721,"data":"[2151s] field rep 1 LGBM_broad         AUC 0.8141 weighted 0.7435 AP 0.3682 Brier 0.0979 ECE 0.0074 \n"}
+,{"stream_name":"stdout","time":2152.383960687,"data":"[2152s] field rep 1 LGBM_knowledge     AUC 0.8589 weighted 0.8305 AP 0.4605 Brier 0.0893 ECE 0.0062 \n"}
+,{"stream_name":"stdout","time":2152.437898444,"data":"[2152s] field rep 1 LGBM_evidence      AUC 0.8823 weighted 0.8570 AP 0.5440 Brier 0.0823 ECE 0.0071 \n"}
+,{"stream_name":"stdout","time":2152.54167416,"data":"[2152s] field rep 1 concat             AUC 0.8813 weighted 0.8575 AP 0.5394 Brier 0.0823 ECE 0.0057 seeds 0.8797 0.8790 0.8783 epoch 5.7\n"}
+,{"stream_name":"stdout","time":2152.641930531,"data":"[2152s] field rep 1 concat_drop        AUC 0.8806 weighted 0.8574 AP 0.5379 Brier 0.0825 ECE 0.0065 seeds 0.8790 0.8785 0.8783 epoch 5.7\n"}
+,{"stream_name":"stdout","time":2152.745168727,"data":"[2152s] field rep 1 c2t                AUC 0.8815 weighted 0.8576 AP 0.5421 Brier 0.0822 ECE 0.0059 seeds 0.8787 0.8785 0.8803 epoch 4.5\n"}
+,{"stream_name":"stdout","time":2152.844105999,"data":"[2152s] field rep 1 c2t_drop           AUC 0.8810 weighted 0.8571 AP 0.5401 Brier 0.0824 ECE 0.0062 seeds 0.8777 0.8788 0.8799 epoch 4.7\n"}
+,{"stream_name":"stdout","time":2152.948967901,"data":"[2152s] field rep 1 nocross_drop       AUC 0.8807 weighted 0.8567 AP 0.5394 Brier 0.0824 ECE 0.0053 seeds 0.8778 0.8788 0.8799 epoch 4.5\n"}
+,{"stream_name":"stdout","time":2153.068064258,"data":"[2152s] field rep 1 wrongtask_drop     AUC 0.8791 weighted 0.8553 AP 0.5363 Brier 0.0826 ECE 0.0052 seeds 0.8746 0.8782 0.8772 epoch 6.3\n"}
+,{"stream_name":"stdout","time":2153.127176657,"data":"[2152s] field rep 1 c2t_drop+LGBM      AUC 0.8845 weighted 0.8600 AP 0.5484 Brier 0.0815 ECE 0.0063 \n"}
+,{"stream_name":"stdout","time":2153.183173065,"data":"[2152s] field rep 1 concat_drop+LGBM   AUC 0.8845 weighted 0.8603 AP 0.5479 Brier 0.0815 ECE 0.0053 \n"}
+,{"stream_name":"stdout","time":2159.503648366,"data":"[2159s] field rep 1 DIFF c2t_drop - concat_drop +0.0004 [-0.0003,+0.0012]\n"}
+,{"stream_name":"stdout","time":2165.800661479,"data":"[2165s] field rep 1 DIFF c2t - concat +0.0002 [-0.0010,+0.0012]\n"}
+,{"stream_name":"stdout","time":2172.163453994,"data":"[2171s] field rep 1 DIFF concat_drop - concat -0.0007 [-0.0015,-0.0001]\n"}
+,{"stream_name":"stdout","time":2178.466626416,"data":"[2178s] field rep 1 DIFF c2t_drop - nocross_drop +0.0002 [-0.0004,+0.0009]\n"}
+,{"stream_name":"stdout","time":2184.878312537,"data":"[2184s] field rep 1 DIFF c2t_drop - wrongtask_drop +0.0019 [+0.0003,+0.0034]\n"}
+,{"stream_name":"stdout","time":2191.314647414,"data":"[2190s] field rep 1 DIFF c2t_drop - LGBM_broad +0.0669 [+0.0547,+0.0789]\n"}
+,{"stream_name":"stdout","time":2197.927722367,"data":"[2197s] field rep 1 DIFF c2t_drop - LGBM_evidence -0.0014 [-0.0033,+0.0005]\n"}
+,{"stream_name":"stdout","time":2204.362643871,"data":"[2204s] field rep 1 DIFF c2t_drop - LGBM_knowledge +0.0220 [+0.0179,+0.0270]\n"}
+,{"stream_name":"stdout","time":2210.846190338,"data":"[2210s] field rep 1 DIFF c2t_drop+LGBM - concat_drop+LGBM +0.0000 [-0.0004,+0.0005]\n"}
+,{"stream_name":"stdout","time":2213.106671866,"data":"VERSIONS python 3.13.16 numpy 2.1.3 pandas 2.3.3 scipy 1.16.3 scikit-learn 1.6.1 lightgbm 4.6.0 catboost 1.2.10 torch 2.11.0+cu130 transformers 5.20.2 sentence-transformers 5.7.0 statsmodels 0.15.0\n"}
+,{"stream_name":"stderr","time":2218.965988256,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2218.966020334,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2219.158043858,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2219.15807063,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2219.898601262,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2220.97367857,"data":"[NbConvertApp] Writing 474312 bytes to __results__.html\n"}
+]

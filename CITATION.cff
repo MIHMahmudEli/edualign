@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the article. Full citation details will be added on publication."
+title: "Validating curriculum-job alignment against graduate outcomes: An AI and machine learning approach with EduAlign"
+type: software
+authors:
+  - name: "The EduAlign authors"
+version: "1.0.0"
+date-released: "2026-12-26"
+license: MIT
+repository-code: "https://github.com/MIHMahmudEli/edualign"
+url: "https://huggingface.co/datasets/MohsinElis/edualign"
+keywords:
+  - curriculum analytics
+  - artificial intelligence
+  - higher education
+  - graduate employability
+  - job mismatch
+  - algorithmic fairness

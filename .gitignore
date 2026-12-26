@@ -1,0 +1,8 @@
+work/
+__pycache__/
+*.pyc
+.env
+.ipynb_checkpoints/
+*.aux
+*.log
+!results/*.log
